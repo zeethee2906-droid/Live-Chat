@@ -1,0 +1,24 @@
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+import { getAuth } from "firebase/auth";
+import { getFirestore } from "firebase/firestore";
+import { getStorage } from "firebase/storage";
+const firebaseConfig = {
+  apiKey: "AIzaSyAK8kNVMCWvrBzDkgVySUcRM4rbNVv2ZZo",
+  authDomain: "vue-blog-system-5e19f.firebaseapp.com",
+  projectId: "vue-blog-system-5e19f",
+  storageBucket: "vue-blog-system-5e19f.firebasestorage.app",
+  messagingSenderId: "1001068998075",
+  appId: "1:1001068998075:web:bbcf90fc1ee038b3f2a89e",
+  measurementId: "G-FEY862QKTF",
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+
+export const analytics = getAnalytics(app);
+export const auth = getAuth(app);
+export const db = getFirestore(app);
+export const storage = getStorage(app);
+export default app;
